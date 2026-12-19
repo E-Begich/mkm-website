@@ -23,7 +23,7 @@ function Navbar() {
       <a className="brand" href="#pocetna" aria-label="MKM početna">
         <img
           className="brand-logo"
-          src="/images/logo.png"
+          src={`${import.meta.env.BASE_URL}images/logo.png`}
           alt="MKM – tapetarska radionica"
         />
       </a>

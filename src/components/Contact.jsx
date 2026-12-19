@@ -84,7 +84,7 @@ function Contact() {
 
       <div className="contact-decoration">
         <img
-          src="/images/logo.png"
+          src={`${import.meta.env.BASE_URL}images/logo.png`}
           alt=""
           className="contact-logo"
         />

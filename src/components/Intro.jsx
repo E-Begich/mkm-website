@@ -63,7 +63,7 @@ function Intro() {
 
       <div className="intro-decoration">
         <img
-          src="/images/logo.png"
+          src={`${import.meta.env.BASE_URL}images/logo.png`}
           alt="MKM – tapetarska radionica"
           className="intro-logo"
         />

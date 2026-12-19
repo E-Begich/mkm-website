@@ -6,7 +6,12 @@ import { ArrowDown, ArrowRight } from "lucide-react";
 function Hero() {
   return (
     <section className="hero" id="pocetna">
-      <div className="hero-image" />
+      <div
+        className="hero-image"
+        style={{
+          "--hero-image": `url("${import.meta.env.BASE_URL}images/hero-mkm.png")`,
+        }}
+      />
 
       <div className="hero-content">
         <motion.div

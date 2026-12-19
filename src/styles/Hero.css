@@ -31,7 +31,7 @@
       rgba(20, 18, 16, 0.78) 0%,
       rgba(20, 18, 16, 0.42) 45%,
       rgba(20, 18, 16, 0.12) 100%),
-    url('/images/hero-mkm.png');
+    var(--hero-image);
   background-size: cover;
   background-position: center 55%;
   background-repeat: no-repeat;
@@ -106,12 +106,12 @@
   border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-.hero-bottom > span:first-child {
+.hero-bottom>span:first-child {
   font-size: 12px;
   letter-spacing: 2px;
 }
 
-.hero-bottom > a {
+.hero-bottom>a {
   width: 40px;
   height: 40px;
   border: 1px solid rgba(255, 255, 255, 0.5);
@@ -121,7 +121,7 @@
   transition: background 0.25s;
 }
 
-.hero-bottom > a:hover {
+.hero-bottom>a:hover {
   background: #c62828;
 }
 
@@ -156,7 +156,7 @@
         rgba(20, 18, 16, 0.78) 0%,
         rgba(20, 18, 16, 0.45) 45%,
         rgba(20, 18, 16, 0.18) 100%),
-      url('/images/hero-mkm.png');
+      var(--hero-image);
   }
 
   .hero-content {
@@ -182,7 +182,7 @@
     padding: 17px 7%;
   }
 
-  .hero-bottom > span:first-child {
+  .hero-bottom>span:first-child {
     font-size: 8px;
     letter-spacing: 1px;
   }
@@ -198,7 +198,7 @@
     flex-direction: column;
   }
 
-  .hero-bottom > span:first-child {
+  .hero-bottom>span:first-child {
     max-width: 100px;
     line-height: 1.7;
   }

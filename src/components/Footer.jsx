@@ -10,7 +10,7 @@ function Footer() {
       >
         <img
           className="brand-logo"
-          src="/images/logo.png"
+          src={`${import.meta.env.BASE_URL}images/logo.png`}
           alt="MKM – tapetarska radionica"
         />
       </a>
