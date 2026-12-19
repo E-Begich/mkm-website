@@ -43,14 +43,5 @@ export const portfolioCategories = [
       "/images/moto/mkm-moto-2.jpg",
       "/images/moto/mkm-moto-3.jpg",
     ],
-  },
-  {
-    title: "Ostalo",
-    cover: "/images/namjestaj/mkm-ostalo-3.jpg",
-    images: [
-      "/images/namjestaj/mkm-ostalo-1.jpg",
-      "/images/namjestaj/mkm-ostalo-2.jpg",
-      "/images/namjestaj/mkm-ostalo-3.jpg"
-    ],
-  },
+  }
 ];

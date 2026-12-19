@@ -11,7 +11,8 @@ import Portfolio from "./components/Portfolio";
 import GalleryModal from "./components/GalleryModal";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import RequestForm from "./components/RequestForm";
+import Reviews from "./components/Reviews";
+import HowWeWorks from "./components/HowWeWorks";
 
 import { portfolioCategories } from "./data/portfolioData";
 
@@ -30,7 +31,7 @@ function App() {
       <Hero />
       <Intro />
       <Services />
-
+      <HowWeWorks />
       <Portfolio
         categories={portfolioCategories}
         onOpenGallery={openGallery}
@@ -42,9 +43,9 @@ function App() {
           onClose={closeGallery}
         />
       )}
+            <Reviews />
 
       <Contact />
-      <RequestForm />
       <Footer />
     </main>
   );

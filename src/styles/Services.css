@@ -33,13 +33,13 @@
 .service-card h3 {
   font-family: 'Playfair Display', serif;
   font-weight: 500;
-  font-size: 23px;
+  font-size: 25px;
   margin: 30px 0 12px;
 }
 
 .service-card p {
   color: #777;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 

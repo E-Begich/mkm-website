@@ -1,8 +1,13 @@
+
+import { useState } from "react";
 import "../styles/Contact.css";
 
-import { ArrowRight, Phone, Mail, MapPin } from "lucide-react";
+import { ArrowRight, Phone, Mail, MapPin, X } from "lucide-react";
+import RequestForm from "./RequestForm";
 
 function Contact() {
+  const [isFormOpen, setIsFormOpen] = useState(false);
+
   return (
     <section className="contact" id="kontakt">
       <div className="contact-content">
@@ -22,9 +27,13 @@ function Contact() {
           a mi ćemo je pretvoriti u stvarnost.
         </p>
 
-        <a href="#upit" className="button-primary">
+        <button
+          type="button"
+          className="button-primary"
+          onClick={() => setIsFormOpen(true)}
+        >
           Zatražite ponudu <ArrowRight size={17} />
-        </a>
+        </button>
       </div>
 
       <div className="contact-location">
@@ -80,6 +89,29 @@ function Contact() {
           className="contact-logo"
         />
       </div>
+
+      {isFormOpen && (
+        <div
+          className="contact-modal-overlay"
+          onClick={() => setIsFormOpen(false)}
+        >
+          <div
+            className="contact-modal"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <button
+              type="button"
+              className="contact-modal-close"
+              onClick={() => setIsFormOpen(false)}
+              aria-label="Zatvori obrazac"
+            >
+              <X size={22} />
+            </button>
+
+            <RequestForm onClose={() => setIsFormOpen(false)} />
+          </div>
+        </div>
+      )}
     </section>
   );
 }

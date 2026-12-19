@@ -1,0 +1,91 @@
+
+.how-we-work {
+  padding: 100px 11%;
+  background: #fff;
+}
+
+/* Naslov sekcije */
+.how-we-work .section-heading {
+  text-align: center;
+}
+
+.how-we-work .section-heading > div {
+  width: 100%;
+}
+
+.how-we-work .eyebrow {
+  display: flex;
+  justify-content: center;
+}
+
+/* Tri koraka */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  margin-top: 55px;
+  text-align: center;
+}
+
+.step-item {
+  position: relative;
+  padding-top: 25px;
+  border-top: 1px solid #ddd;
+}
+
+.step-number {
+  display: inline-block;
+  color: #c62828;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.step-item h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: 25px;
+  margin: 0 0 14px;
+}
+
+.step-item p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+/* Tablet */
+@media (max-width: 1050px) {
+  .how-we-work {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .steps-grid {
+    gap: 30px;
+  }
+}
+
+/* Mobitel */
+@media (max-width: 760px) {
+  .how-we-work {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 40px;
+  }
+
+  .step-item {
+    padding-top: 20px;
+  }
+
+  .step-item h3 {
+    font-size: 23px;
+  }
+}

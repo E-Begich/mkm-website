@@ -1,6 +1,6 @@
 import "../styles/Intro.css";
 
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Star } from "lucide-react";
 
 function Intro() {
   return (
@@ -18,19 +18,44 @@ function Intro() {
         </h2>
 
         <p>
-          MKM je tapetarska radionica iz Rijeke koja se od 2007.
-          godine bavi tapeciranjem namještaja, uređenjem interijera
-          vozila i plovila te izradom auto presvlaka i tepiha.
+          MKM je tapetarska radionica iz Rijeke koja od 2007. godine
+          spaja iskustvo, znanje i preciznost u izradi tapetarskih radova.
+          Bavimo se uređenjem interijera vozila, plovila i motocikala te
+          izradom auto presvlaka i tepiha.
         </p>
-
         <p>
-          Svakom projektu pristupamo individualno, s naglaskom na
-          kvalitetu izrade, pažnju prema detaljima i rješenja
-          prilagođena željama naših klijenata. Naš je cilj pružiti
-          profesionalnu uslugu i kvalitetan rezultat po pristupačnim
-          cijenama.
+          Vjerujemo da svaki interijer zaslužuje pažnju. Zato svakom
+          projektu pristupamo individualno, vodeći računa o željama klijenata,
+          odabiru materijala i svakom detalju izrade.
         </p>
+        <p>
+          Bilo da je riječ o osvježavanju unutrašnjosti automobila,
+          uređenju interijera plovila ili motocikla, odnosno izradi auto
+          presvlaka po mjeri, cilj nam je ponuditi rješenje koje spaja funkcionalnost,
+          estetiku i dugotrajnost.
+        </p>
+        <p>
+          Kroz godine rada stekli smo iskustvo na različitim vrstama
+          tapetarskih projekata, a svakom novom zadatku pristupamo s
+          jednakom posvećenošću, od prve ideje do završne izrade.
+        </p>
+        <div className="intro-rating">
+          <strong>4,8</strong>
 
+          <div className="intro-rating-info">
+            <div className="intro-stars">
+              {Array.from({ length: 5 }, (_, index) => (
+                <Star key={index} size={17} fill="currentColor" />
+              ))}
+            </div>
+
+            <span>Na temelju 64 Google recenzije</span>
+          </div>
+        </div>
+
+        <p className="intro-rating-message">
+          Povjerenje naših klijenata naša je najveća vrijednost.
+        </p>
         <a href="#usluge" className="text-link">
           Saznajte više o našim uslugama <ArrowRight size={17} />
         </a>

@@ -1,0 +1,191 @@
+
+.reviews {
+  padding: 100px 11%;
+  background: #fff;
+}
+
+.reviews-heading h2 {
+  margin-top: 25px;
+}
+
+.reviews-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #9b938a;
+}
+
+.reviews-label .eyebrow-line {
+  display: inline-block;
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.reviews h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 400;
+  line-height: 1.25;
+  margin: 0 0 30px;
+  color: #292929;
+}
+
+.reviews h2 span {
+  color: #9b938a;
+}
+
+.reviews-rating {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.reviews-rating > strong {
+  font-size: 38px;
+  font-weight: 500;
+  color: #292929;
+}
+
+.reviews-rating-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  font-size: 13px;
+  color: #777;
+}
+
+.reviews-stars,
+.review-stars {
+  display: flex;
+  gap: 4px;
+  color: #e5a000;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.review-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.review-card h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #292929;
+}
+
+.review-details {
+  display: block;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #999;
+}
+
+.review-quote-icon {
+  flex-shrink: 0;
+  color: #c62828;
+  opacity: 0.7;
+}
+
+.review-card p {
+  margin: 18px 0 25px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #666;
+  flex-grow: 1;
+}
+
+.review-date {
+  font-size: 12px;
+  color: #999;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.reviews-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin: 45px auto 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #c62828;
+  transition: gap 0.3s ease;
+}
+
+.reviews-link:hover {
+  gap: 16px;
+}
+
+/* Tablet */
+@media (max-width: 1050px) {
+  .reviews {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .reviews-grid {
+    gap: 15px;
+  }
+
+  .review-card {
+    padding: 22px;
+  }
+}
+
+/* Mobiteli */
+@media (max-width: 760px) {
+  .reviews {
+    padding: 75px 7%;
+  }
+
+  .reviews-heading {
+    margin-bottom: 40px;
+  }
+
+  .reviews h2 {
+    font-size: 34px;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .review-card {
+    padding: 25px;
+  }
+}

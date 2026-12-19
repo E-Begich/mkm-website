@@ -1,11 +1,6 @@
 
 import { useState } from "react";
-import {
-  ArrowRight,
-  Paperclip,
-  X,
-  ImagePlus,
-} from "lucide-react";
+import { ArrowRight, Paperclip, X } from "lucide-react";
 
 import "../styles/RequestForm.css";
 
@@ -94,7 +89,7 @@ function RequestForm() {
   };
 
   return (
-    <section className="request-form-section" id="upit">
+    <div className="request-form-section">
       <div className="request-form-container">
         <div className="request-form-heading">
           <span className="eyebrow dark-eyebrow">
@@ -167,9 +162,6 @@ function RequestForm() {
               >
                 <option value="" disabled>
                   Odaberite uslugu
-                </option>
-                <option value="Tapeciranje namještaja">
-                  Tapeciranje namještaja
                 </option>
                 <option value="Auto interijeri">Auto interijeri</option>
                 <option value="Nautika">Nautika</option>
@@ -269,7 +261,7 @@ function RequestForm() {
           )}
         </form>
       </div >
-    </section >
+    </div >
   );
 }
 
