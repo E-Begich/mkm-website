@@ -1,16 +1,41 @@
-# React + Vite
+# MKM – Upholstery Workshop Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live Website:** https://e-begich.github.io/mkm-website/
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This is a responsive website developed for **MKM Upholstery Workshop**, a company established in 2007 and based in Rijeka, Croatia.
 
-## React Compiler
+The website presents the workshop, its services, completed projects, and contact information. It is designed to provide visitors with a clear overview of the company's work and an easy way to get in touch.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- **Home Section** – Introduction and main presentation of the workshop.
+- **About Us** – Information about the company and its experience.
+- **Services** – Overview of the upholstery services offered.
+- **Portfolio** – Gallery of completed projects.
+- **Customer Reviews** – Customer feedback and testimonials.
+- **Contact Section** – Contact information and Google Maps integration.
+- **Contact Form** – Form for sending inquiries with the option to attach photos.
+- **Responsive Design** – Adapted for desktop, tablet, and mobile devices.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React
+- JavaScript
+- Vite
+- CSS
+- Framer Motion
+- Lucide React
+- PHP
+- PHPMailer
+- Google Maps Embed
+
+## Getting Started
+
+To run the project locally, follow these steps:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/E-Begich/mkm-website.git
