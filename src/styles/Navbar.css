@@ -1,10 +1,11 @@
+
 .site-header {
     height: 94px;
     padding: 0 7%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #fff;
+    background: #292929;
     position: relative;
     z-index: 10;
 }
@@ -14,6 +15,7 @@
     flex-direction: column;
     gap: 3px;
     flex-shrink: 0;
+    transform: translate(100px, 4px);
 }
 
 .brand-mark {
@@ -36,10 +38,11 @@
 
 .brand-logo {
     display: block;
-    width: 200px;
+    width: 190px;
+    max-height: 65px;
     height: auto;
-    max-height: 70px;
     object-fit: contain;
+    object-position: center;
 }
 
 .navigation {
@@ -51,7 +54,7 @@
 .nav-link {
     font-size: 16px;
     font-weight: 500;
-    color: #555;
+    color: #fff;
     transition: color 0.25s;
 }
 
@@ -76,67 +79,57 @@
     background: #9f1f1f;
 }
 
+/* Hamburger je skriven na velikim ekranima */
 .menu-toggle {
     display: none;
-    background: none;
-    border: 0;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    background: transparent;
+    border: none;
     cursor: pointer;
+    z-index: 12;
+    width: 42px;
+    height: 42px;
 }
 
+/* Tablet i manji laptopi */
 @media (max-width: 1050px) {
     .site-header {
         padding: 0 5%;
     }
 
-    .navigation {
-        gap: 17px;
-    }
-
-    .nav-link {
-        font-size: 11px;
-    }
-
-    .nav-contact {
-        padding: 12px;
-    }
-}
-
-@media (max-width: 760px) {
-    .site-header {
-        height: 78px;
-    }
-
-    .brand-mark {
-        font-size: 30px;
+    .brand {
+        transform: none;
     }
 
     .menu-toggle {
-        display: block;
-        z-index: 12;
+        display: flex;
     }
 
     .navigation {
         display: none;
         position: absolute;
-        top: 78px;
+        top: 94px;
         left: 0;
         right: 0;
         padding: 25px 7% 30px;
-        background: white;
-        box-shadow: 0 15px 25px rgba(0, 0, 0, 0.08);
+        background: #292929;
+        box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
         align-items: stretch;
+        flex-direction: column;
         gap: 0;
     }
 
     .navigation-open {
         display: flex;
-        flex-direction: column;
     }
 
     .nav-link {
         padding: 15px 0;
-        border-bottom: 1px solid #eee;
+        border-bottom: 1px solid #444;
         font-size: 13px;
+        color: #fff;
     }
 
     .nav-contact {
@@ -146,6 +139,22 @@
     }
 }
 
+/* Mobiteli */
+@media (max-width: 760px) {
+    .site-header {
+        height: 78px;
+    }
+
+    .navigation {
+        top: 78px;
+    }
+
+    .brand-logo {
+        width: 165px;
+        max-height: 58px;
+    }
+}
+
 .nav-contact:hover {
-  background: #9f1f1f;
+    background: #9f1f1f;
 }

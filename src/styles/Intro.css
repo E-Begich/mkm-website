@@ -50,7 +50,7 @@
   max-width: 900px;
 }
 
-.intro-content > p {
+.intro-content>p {
   max-width: 850px;
   font-size: 17px;
   line-height: 1.8;
@@ -73,14 +73,14 @@
   bottom: 0;
   width: 400px;
   pointer-events: none;
+  opacity: 0.08;
 }
 
 .intro-logo {
   display: block;
   width: 100%;
   height: auto;
-  opacity: 0.12;
-  filter: grayscale(1);
+  filter: brightness(0) saturate(100%);
   object-fit: contain;
 }
 
@@ -105,8 +105,9 @@
   }
 
   .intro-decoration {
-    font-size: 110px;
-    bottom: -35px;
+    width: 230px;
+    right: -35px;
+    bottom: -20px;
   }
 }
 
@@ -117,7 +118,7 @@
   margin-top: 30px;
 }
 
-.intro-rating > strong {
+.intro-rating>strong {
   font-size: 34px;
   font-weight: 500;
   color: #292929;
